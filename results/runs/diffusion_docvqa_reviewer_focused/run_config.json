@@ -1,0 +1,16 @@
+{
+  "dataset": "docvqa",
+  "seeds": [
+    13,
+    29,
+    47
+  ],
+  "epochs": 12,
+  "train_limit": null,
+  "eval_limit": null,
+  "sampling_steps": [
+    250
+  ],
+  "sweep_limit": 128,
+  "run_tag": "reviewer_focused"
+}

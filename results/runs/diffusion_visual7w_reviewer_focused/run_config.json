@@ -1,0 +1,14 @@
+{
+  "dataset": "visual7w",
+  "seeds": [
+    13
+  ],
+  "epochs": 12,
+  "train_limit": null,
+  "eval_limit": 1024,
+  "sampling_steps": [
+    2000
+  ],
+  "sweep_limit": 128,
+  "run_tag": "reviewer_focused"
+}

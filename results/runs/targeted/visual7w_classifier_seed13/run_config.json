@@ -1,0 +1,8 @@
+{
+  "dataset_dir": "data/visual7w",
+  "output_dir": "runs/targeted/visual7w_classifier_seed13",
+  "baseline": "classifier",
+  "seed": 13,
+  "epochs": 6,
+  "batch_size": 96
+}

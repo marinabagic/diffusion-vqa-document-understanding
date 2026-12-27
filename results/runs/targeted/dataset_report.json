@@ -1,0 +1,123 @@
+{
+  "docvqa": {
+    "train": {
+      "n_questions": 39463,
+      "n_with_reference_answer": 39463,
+      "answer_words_median": 1.0,
+      "answer_words_p95": 5.0,
+      "answer_words_bins": {
+        "1": 19796,
+        "2": 6773,
+        "3": 7118,
+        "4-5": 4066,
+        "6-10": 1522,
+        "11+": 188
+      }
+    },
+    "validation": {
+      "n_questions": 5349,
+      "n_with_reference_answer": 5349,
+      "answer_words_median": 2.0,
+      "answer_words_p95": 6.0,
+      "answer_words_bins": {
+        "1": 2663,
+        "2": 1034,
+        "3": 826,
+        "4-5": 526,
+        "6-10": 270,
+        "11+": 30
+      }
+    },
+    "test": {
+      "n_questions": 5188,
+      "n_with_reference_answer": 5188,
+      "answer_words_median": 1.0,
+      "answer_words_p95": 1.0,
+      "answer_words_bins": {
+        "1": 5188,
+        "2": 0,
+        "3": 0,
+        "4-5": 0,
+        "6-10": 0,
+        "11+": 0
+      }
+    }
+  },
+  "visual7w": {
+    "train": {
+      "n_questions": 69817,
+      "n_with_reference_answer": 69817,
+      "answer_words_median": 1.0,
+      "answer_words_p95": 5.0,
+      "answer_words_bins": {
+        "1": 35616,
+        "2": 14776,
+        "3": 11564,
+        "4-5": 6007,
+        "6-10": 1775,
+        "11+": 79
+      },
+      "question_types": {
+        "what": 33293,
+        "when": 3253,
+        "how": 10305,
+        "who": 7075,
+        "why": 4470,
+        "where": 11421
+      },
+      "candidate_count_distribution": {
+        "4": 69817
+      }
+    },
+    "val": {
+      "n_questions": 28020,
+      "n_with_reference_answer": 28020,
+      "answer_words_median": 1.0,
+      "answer_words_p95": 4.0,
+      "answer_words_bins": {
+        "1": 14368,
+        "2": 6011,
+        "3": 4654,
+        "4-5": 2270,
+        "6-10": 682,
+        "11+": 35
+      },
+      "question_types": {
+        "where": 4590,
+        "what": 13296,
+        "when": 1262,
+        "who": 2879,
+        "why": 1782,
+        "how": 4211
+      },
+      "candidate_count_distribution": {
+        "4": 28020
+      }
+    },
+    "test": {
+      "n_questions": 42031,
+      "n_with_reference_answer": 42031,
+      "answer_words_median": 1.0,
+      "answer_words_p95": 4.0,
+      "answer_words_bins": {
+        "1": 21597,
+        "2": 8861,
+        "3": 6953,
+        "4-5": 3559,
+        "6-10": 1011,
+        "11+": 50
+      },
+      "question_types": {
+        "what": 20100,
+        "where": 6922,
+        "how": 6265,
+        "who": 4215,
+        "when": 1897,
+        "why": 2632
+      },
+      "candidate_count_distribution": {
+        "4": 42031
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "n_examples": 5349,
+  "normalization": "lowercase; strip [CLS]/[SEP]/[PAD]/[MASK]/[UNK]; remove ASCII punctuation; collapse whitespace",
+  "exact_match": {
+    "mean": 0.0001869508319312021,
+    "lower": 0.0,
+    "upper": 0.0005608524957936063
+  },
+  "anls": {
+    "mean": 0.0010954034229412805,
+    "lower": 0.00042971050910619056,
+    "upper": 0.0018815446279691927
+  },
+  "rougeL": {
+    "mean": 0.005251340371038101,
+    "lower": 0.004138079290819351,
+    "upper": 0.006461954586899237
+  },
+  "bertscore_f1": {
+    "mean": -0.01751484025644639,
+    "lower": -0.023984734370917804,
+    "upper": -0.011294763148962958
+  },
+  "bertscore_model": "roberta-large",
+  "bertscore_layer": 17,
+  "bertscore_empty_policy": "one for both empty; zero for exactly one empty",
+  "bertscore_nonempty_pairs": 5337,
+  "bertscore_empty_pairs": 12,
+  "bertscore_rescaled": true,
+  "sacrebleu": 0.027677429229845205,
+  "meteor": 0.003273205870109473,
+  "latency_ms": {
+    "mean": 309.4103941711313,
+    "lower": 309.2780287469079,
+    "upper": 309.5797072081508
+  },
+  "seeds": [
+    29
+  ]
+}

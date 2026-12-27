@@ -1,0 +1,8 @@
+{
+  "dataset_dir": "data/visual7w",
+  "output_dir": "runs/targeted/visual7w_autoregressive_seed13",
+  "baseline": "autoregressive",
+  "seed": 13,
+  "epochs": 6,
+  "batch_size": 16
+}

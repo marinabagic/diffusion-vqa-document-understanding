@@ -1,0 +1,8 @@
+{
+  "n_examples": 1024,
+  "accuracy": 0.5146484375,
+  "method": "generated-answer CLIP text cosine to four Visual7W candidates",
+  "encoder": "openai/clip-vit-base-patch32",
+  "subset": "fixed seed 2026, 1024 test examples",
+  "source": "runs/targeted/visual7w_autoregressive_seed13/test_predictions.jsonl"
+}

@@ -1,0 +1,12 @@
+{
+  "dataset_dir": "data/docvqa",
+  "output_dir": "runs/targeted/docvqa_layoutlmv3_seed13",
+  "seed": 13,
+  "epochs": 3,
+  "learning_rate": 3e-05,
+  "train_batch_size": 4,
+  "eval_batch_size": 8,
+  "gradient_accumulation": 4,
+  "max_length": 512,
+  "model": "microsoft/layoutlmv3-base"
+}

@@ -1,0 +1,36 @@
+{
+  "n_examples": 42031,
+  "normalization": "lowercase; strip [CLS]/[SEP]/[PAD]/[MASK]/[UNK]; remove ASCII punctuation; collapse whitespace",
+  "exact_match": {
+    "mean": 0.22252623063929006,
+    "lower": 0.2183864290642621,
+    "upper": 0.22642870738264614
+  },
+  "anls": {
+    "mean": 0.23208007678437756,
+    "lower": 0.22857506353470952,
+    "upper": 0.23565486696589813
+  },
+  "rougeL": {
+    "mean": 0.3297387953343921,
+    "lower": 0.3257084689255062,
+    "upper": 0.3337897081634083
+  },
+  "bertscore_f1": {
+    "mean": 0.543322372623136,
+    "lower": 0.540261131077797,
+    "upper": 0.546350180759496
+  },
+  "bertscore_model": "roberta-large",
+  "bertscore_rescaled": true,
+  "sacrebleu": 14.289657838374135,
+  "meteor": 0.20768286899991295,
+  "latency_ms": {
+    "mean": 0.00249182601609755,
+    "lower": 0.00249182601609755,
+    "upper": 0.00249182601609755
+  },
+  "seeds": [
+    13
+  ]
+}
